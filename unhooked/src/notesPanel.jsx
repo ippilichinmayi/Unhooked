@@ -18,7 +18,7 @@ function NotesPanel() {
         } catch (err) {
             const full = /quota/i.test(err.message);
             setError(full
-                ? `Storage full. Your ${what} not saved.`
+                ? `Storage full. Your ${what} not saved. Delete a screenshot to free up space.`
                 : `Your ${what} not saved. Reload the page and try again.`);
             return false;
         }
@@ -29,6 +29,14 @@ function NotesPanel() {
 
         // Keep the screenshot only if it was saved. Otherwise it would make every later save fail too.
         if (await save({ notes, timestamps: updated }, "last screenshot was")) {
+            setTimestamps(updated);
+        }
+    }
+
+    async function handleDeleteTimestamp(indexToDelete) {
+        const updated = timestamps.filter((_, index) => index !== indexToDelete);
+
+        if (await save({ notes, timestamps: updated }, "change was")) {
             setTimestamps(updated);
         }
     }
@@ -60,6 +68,7 @@ function NotesPanel() {
             <Timestamp
                 vec={timestamps}
                 onAddTimestamp={handleAddTimestamp}
+                onDeleteTimestamp={handleDeleteTimestamp}
             />
         </section>
         

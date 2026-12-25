@@ -11,3 +11,8 @@
     color: #ffffff;
     font-size: 14px;
 }
+
+.timestamp-delete {
+    margin-left: 8px;
+    cursor: pointer;
+}

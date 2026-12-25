@@ -20,6 +20,7 @@
 - Capture screenshots of important moments in a lecture.
 - Every screenshot is saved together with its corresponding video timestamp.
 - Clicking a saved screenshot takes you back to the exact moment in the video, making revision faster and more efficient.
+- Delete screenshots you no longer need to free up space.
 - Screenshots are stored as WebP, so far more of them fit in Chrome's 10 MB extension storage.
 
 | Measured on 25 December 2026 | PNG (before) | WebP (now) |

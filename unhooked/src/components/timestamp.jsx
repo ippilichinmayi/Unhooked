@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-function Timestamp({vec,onAddTimestamp}) {
+function Timestamp({vec,onAddTimestamp,onDeleteTimestamp}) {
 
     function saveTimestamp() {
         const video = document.querySelector("video");
@@ -39,6 +39,13 @@ function Timestamp({vec,onAddTimestamp}) {
         }
     }} />
                     {Math.floor(item.time / 60)}:{Math.floor(item.time % 60).toString().padStart(2, "0")} minutes
+                    <button
+                        className="timestamp-delete"
+                        aria-label={`Delete screenshot ${index + 1}`}
+                        onClick={() => onDeleteTimestamp(index)}
+                    >
+                        Delete
+                    </button>
                 </div>
             ))}
 
