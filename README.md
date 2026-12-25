@@ -20,6 +20,14 @@
 - Capture screenshots of important moments in a lecture.
 - Every screenshot is saved together with its corresponding video timestamp.
 - Clicking a saved screenshot takes you back to the exact moment in the video, making revision faster and more efficient.
+- Screenshots are stored as WebP, so far more of them fit in Chrome's 10 MB extension storage.
+
+| Measured on 25 December 2026 | PNG (before) | WebP (now) |
+|---|---|---|
+| Average size of a 1080p screenshot | 1.3 MB | 89 KB (93% smaller) |
+| Screenshots that fit in 10 MB, on average | about 7 | about 115 |
+
+These averages come from 39 frames taken from 5 YouTube videos: a blackboard, a whiteboard and a stage lecture, a coding screencast and an animated lesson. Detailed frames take more space, so the coding screencast fits about 52.
 
 ---
 
