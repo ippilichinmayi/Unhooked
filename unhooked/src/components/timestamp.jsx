@@ -12,8 +12,8 @@ function Timestamp({vec,onAddTimestamp}) {
         if(!ctx) return;
         ctx.drawImage(video, 0, 0);
 
-        const image = canvas.toDataURL("image/png");
-        
+        // WebP is far smaller than PNG here, so many more screenshots fit in Chrome's 10 MB limit.
+        const image = canvas.toDataURL("image/webp", 0.8);
 
         const time = video.currentTime;   
 
