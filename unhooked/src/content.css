@@ -3,3 +3,11 @@
     height: 100%;
 }
 
+.save-error {
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #b3261e;
+    color: #ffffff;
+    font-size: 14px;
+}
